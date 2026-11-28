@@ -4687,7 +4687,7 @@ body.home .primary-nav li:first-child a::after {
 .running-dashboard [data-sport="hike"], .running-dashboard[data-sport="hike"] { --sport-tone: #876735; }
 .running-dashboard [data-sport="walk"], .running-dashboard[data-sport="walk"] { --sport-tone: #8a6629; }
 .running-dashboard [data-sport="soccer"], .running-dashboard[data-sport="soccer"] { --sport-tone: #217346; }
-.running-dashboard [data-sport="swim"], .running-dashboard[data-sport="swim"] { --sport-tone: #3462ab; }
+.running-dashboard [data-sport="swim"], .running-dashboard[data-sport="swim"] { --sport-tone: #527db6; }
 .running-dashboard [data-sport="strength"], .running-dashboard[data-sport="strength"] { --sport-tone: #a34767; }
 .running-dashboard [data-sport="other"], .running-dashboard[data-sport="other"] { --sport-tone: #696161; }
 
