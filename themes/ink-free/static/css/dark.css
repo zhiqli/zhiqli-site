@@ -344,3 +344,21 @@ html.dark .about-card::before {
     background:
         repeating-linear-gradient(108deg, transparent 0 84px, rgba(230, 236, 228, 0.08) 85px 87px, transparent 88px 152px);
 }
+
+html.dark .running-dashboard {
+    --ink: #dfe8df;
+    --accent: #8bd77f;
+}
+
+html.dark .running-dashboard [data-sport="ride"], html.dark .running-dashboard[data-sport="ride"] { --sport-tone: #85c2d2; }
+html.dark .running-dashboard [data-sport="hike"], html.dark .running-dashboard[data-sport="hike"] { --sport-tone: #dfb77f; }
+html.dark .running-dashboard [data-sport="walk"], html.dark .running-dashboard[data-sport="walk"] { --sport-tone: #d4b274; }
+html.dark .running-dashboard [data-sport="soccer"], html.dark .running-dashboard[data-sport="soccer"] { --sport-tone: #77c49a; }
+html.dark .running-dashboard [data-sport="swim"], html.dark .running-dashboard[data-sport="swim"] { --sport-tone: #9ab7f5; }
+html.dark .running-dashboard [data-sport="strength"], html.dark .running-dashboard[data-sport="strength"] { --sport-tone: #d5a3bd; }
+html.dark .running-dashboard [data-sport="other"], html.dark .running-dashboard[data-sport="other"] { --sport-tone: #c6b9b3; }
+
+html.dark .running-month-days button .running-day-number {
+    color: #131a14;
+    text-shadow: none;
+}

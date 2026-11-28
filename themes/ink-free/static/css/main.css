@@ -2788,20 +2788,6 @@ body {
 }
 
 @media (max-width: 560px) {
-    .running-calendar-wrap {
-        --running-cell-size: 5px;
-        --running-cell-gap: 2px;
-    }
-
-    .running-calendar-months {
-        font-size: 0.48rem !important;
-    }
-
-    .running-calendar {
-        grid-template-columns: repeat(var(--running-weeks), var(--running-cell-size)) !important;
-        grid-auto-columns: var(--running-cell-size) !important;
-    }
-
     .running-redesign .running-metrics {
         grid-template-columns: 1fr !important;
     }
@@ -4688,6 +4674,290 @@ body.home .primary-nav li:first-child a::after {
     margin-bottom: 30px;
 }
 
+.running-dashboard {
+    --sport-tone: var(--accent);
+}
+
+.running-dashboard [data-sport],
+.running-dashboard[data-sport] {
+    --sport-tone: var(--accent);
+}
+
+.running-dashboard [data-sport="ride"], .running-dashboard[data-sport="ride"] { --sport-tone: #27697b; }
+.running-dashboard [data-sport="hike"], .running-dashboard[data-sport="hike"] { --sport-tone: #876735; }
+.running-dashboard [data-sport="walk"], .running-dashboard[data-sport="walk"] { --sport-tone: #8a6629; }
+.running-dashboard [data-sport="soccer"], .running-dashboard[data-sport="soccer"] { --sport-tone: #217346; }
+.running-dashboard [data-sport="swim"], .running-dashboard[data-sport="swim"] { --sport-tone: #3462ab; }
+.running-dashboard [data-sport="strength"], .running-dashboard[data-sport="strength"] { --sport-tone: #a34767; }
+.running-dashboard [data-sport="other"], .running-dashboard[data-sport="other"] { --sport-tone: #696161; }
+
+.running-sports {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.running-sports[hidden] {
+    display: none;
+}
+
+.running-sports button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 38px;
+    padding: 5px 10px;
+    border: 1px solid color-mix(in srgb, var(--sport-tone) 33%, transparent);
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.83rem;
+    cursor: pointer;
+}
+
+.running-sports button::before,
+.running-sport-tag::before {
+    width: 0.47em;
+    height: 0.47em;
+    flex: 0 0 auto;
+    background: var(--sport-tone);
+    content: "";
+}
+
+.running-sports button span {
+    color: var(--sport-tone);
+    font: 700 0.75rem var(--mono);
+}
+
+.running-sports button:hover,
+.running-sports button[aria-pressed="true"] {
+    border-color: var(--sport-tone);
+    background: color-mix(in srgb, var(--sport-tone) 13%, transparent);
+}
+
+.running-sports button[aria-pressed="true"] {
+    box-shadow: inset 0 -2px var(--sport-tone);
+}
+
+.running-sports button:focus-visible,
+.running-table-scroll:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.running-sport-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    white-space: nowrap;
+}
+
+.running-data-status {
+    order: 1;
+    margin: 0;
+    color: var(--ink);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.running-dashboard button.calendar-cell {
+    display: flex;
+    position: relative;
+    appearance: none;
+    padding: 0;
+    border: 0;
+    cursor: pointer;
+}
+
+.running-dashboard .calendar-cell[aria-pressed="true"],
+.running-dashboard .calendar-cell:focus-visible,
+.running-month-heading button:focus-visible {
+    z-index: 2;
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+
+.running-dashboard .calendar-cell.has-run {
+    background: color-mix(in srgb, var(--sport-tone) var(--activity-heat, 90%), transparent) !important;
+}
+
+.running-dashboard .calendar-cell.level-1 { --activity-heat: 32%; }
+.running-dashboard .calendar-cell.level-2 { --activity-heat: 52%; }
+.running-dashboard .calendar-cell.level-3 { --activity-heat: 72%; }
+
+.running-dashboard .running-calendar-year-label em i {
+    background: var(--sport-tone) !important;
+}
+
+.running-dashboard[data-sport="all"] .calendar-cell.has-run,
+.running-dashboard[data-sport="all"] .running-calendar-year-label em i {
+    display: flex !important;
+    background: transparent !important;
+}
+
+.running-sport-segment {
+    flex: var(--sport-count) 1 0;
+    min-width: 0;
+    background: color-mix(in srgb, var(--sport-tone) var(--activity-heat, 100%), transparent);
+}
+
+.running-dashboard[data-sport="all"] .calendar-cell.has-run {
+    --activity-heat: 100%;
+}
+
+.running-dashboard[data-sport="all"] .calendar-cell.level-1 { --activity-heat: 55%; }
+.running-dashboard[data-sport="all"] .calendar-cell.level-2 { --activity-heat: 70%; }
+.running-dashboard[data-sport="all"] .calendar-cell.level-3 { --activity-heat: 85%; }
+
+.running-sport-segment:first-child {
+    border-radius: inherit;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.running-sport-segment:last-child {
+    border-top-right-radius: inherit;
+    border-bottom-right-radius: inherit;
+}
+
+.running-month-calendar {
+    display: none;
+}
+
+.running-day-details {
+    margin-top: 6px;
+    padding: 8px 0;
+    border-top: 1px solid color-mix(in srgb, var(--ink) 20%, transparent);
+    color: var(--ink);
+    font-size: 0.8rem;
+}
+
+.running-day-details:empty {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.running-day-details p {
+    margin: 0;
+}
+
+.running-day-details ul {
+    display: grid;
+    gap: 5px;
+    padding: 0;
+    margin: 6px 0 0;
+    list-style: none;
+}
+
+.running-day-details li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 8px;
+}
+
+.running-day-details small {
+    margin-inline-start: auto;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 680px) {
+    .running-dashboard .running-calendar-wrap {
+        display: none;
+    }
+
+    .running-month-calendar {
+        display: block;
+    }
+
+    .running-month-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 8px;
+        color: var(--ink);
+        font-size: 0.82rem;
+    }
+
+    .running-month-heading button {
+        min-height: 36px;
+        padding: 4px 10px;
+        border: 1px solid color-mix(in srgb, var(--ink) 25%, transparent);
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+    }
+
+    .running-month-heading button:disabled {
+        opacity: 0.45;
+        cursor: default;
+    }
+
+    .running-month-grid,
+    .running-month-days {
+        display: grid;
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+        gap: 4px;
+    }
+
+    .running-month-days {
+        grid-column: 1 / -1;
+    }
+
+    .running-month-weekday {
+        text-align: center;
+        color: var(--ink);
+        font-size: 0.73rem;
+    }
+
+    .running-month-days .calendar-cell {
+        display: flex;
+        position: relative;
+        align-items: stretch;
+        justify-content: center;
+        min-height: 34px;
+        color: var(--ink);
+        font: 700 0.8rem var(--mono);
+    }
+
+    .running-day-number {
+        display: grid;
+        position: absolute;
+        inset: 0;
+        place-content: center;
+    }
+
+    .running-dashboard .running-month-days .calendar-cell.has-run {
+        --activity-heat: 100%;
+    }
+
+    .running-dashboard .running-month-days .calendar-cell.level-1 { --activity-heat: 85%; }
+    .running-dashboard .running-month-days .calendar-cell.level-2 { --activity-heat: 90%; }
+    .running-dashboard .running-month-days .calendar-cell.level-3 { --activity-heat: 95%; }
+
+    .running-month-days button .running-day-number {
+        color: #fffaf2;
+        text-shadow: 0 1px 2px #20140c;
+    }
+}
+
+.running-table-scroll {
+    overflow-x: auto;
+}
+
+.running-table-scroll .running-table {
+    min-width: 510px;
+}
+
+.running-table-scroll td:first-child,
+.running-table-scroll td:nth-child(n + 4) {
+    white-space: nowrap;
+}
+
 .running-page .running-detail-grid {
     padding: 0 !important;
     margin-bottom: 30px;
@@ -4720,10 +4990,6 @@ body.home .primary-nav li:first-child a::after {
     font-size: 0.66rem;
     font-weight: 800;
     letter-spacing: 0.08em;
-}
-
-.running-page .running-table-wrap {
-    overflow-x: auto;
 }
 
 .running-page .running-calendars:empty {

@@ -1,9 +1,9 @@
 ---
-title: "跑步"
+title: "运动"
 date: 2025-05-14T08:06:49+08:00
 draft: false
 layout: "running"
-description: "站内嵌入式跑步记录面板"
+description: "跑步、骑行、徒步等运动记录与活动日历"
 running:
   intro: "跑步记录保留在这个页面里。后续如果接入 Strava、Keep 或自建运动记录页，也会以内嵌窗口展示，不跳到外部网页。"
   embedUrl: ""

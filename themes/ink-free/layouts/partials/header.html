@@ -26,12 +26,12 @@
 	{{- template "_internal/opengraph.html" . -}}
 	{{- template "_internal/twitter_cards.html" . -}}
 	<link rel="stylesheet" type="text/css" media="screen" href="{{ "css/normalize.css" | relURL }}" />
-	<link rel="stylesheet" type="text/css" media="screen" href="{{ "css/main.css?v=20" | relURL }}" />
+	<link rel="stylesheet" type="text/css" media="screen" href="{{ "css/main.css?v=26" | relURL }}" />
 	{{- if isset .Site.Params "customcss" }}
 		<link rel="stylesheet" type="text/css" href="{{ .Site.Params.customCSS | relURL }}" />
 	{{ end }}
 
-        <link id="dark-scheme" rel="stylesheet" type="text/css" href="{{ "css/dark.css" | relURL }}" />
+        <link id="dark-scheme" rel="stylesheet" type="text/css" href="{{ "css/dark.css?v=26" | relURL }}" />
         {{- if isset .Site.Params "customdarkcss" }}
                 <link id="dark-scheme" rel="stylesheet" type="text/css" href="{{ .Site.Params.customDarkCSS | relURL }}" />
         {{- end }}

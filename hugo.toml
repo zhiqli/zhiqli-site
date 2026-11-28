@@ -70,7 +70,7 @@ url = "/weekly"
 weight = 4
 
 [[menu.main]]
-name = "跑步"
+name = "运动"
 url = "/running"
 weight = 6
 

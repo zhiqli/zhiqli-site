@@ -5,26 +5,28 @@
 {{ $dataUrl := index $running "dataUrl" | default "https://raw.githubusercontent.com/zhiqli/running_page/master/src/static/activities.json" }}
 {{ $sourcePage := index $running "sourcePage" | default "https://zhiqli.github.io/running_page/" }}
 
-<section class="running-embed running-redesign section" aria-label="跑步统计">
+<section class="running-embed running-redesign section" aria-label="运动统计">
 	<div class="running-card running-dashboard" data-running-dashboard data-source-url="{{ $dataUrl }}" data-source-page="{{ $sourcePage }}">
 		<header class="running-block-head">
-			<h2>Overview</h2>
+			<h2>运动概览</h2>
+			<p class="running-data-status" data-running-status role="status">正在加载活动数据…</p>
 		</header>
-		<section class="running-metrics" aria-label="跑步指标">
+		<div class="running-sports" role="group" aria-label="按运动类型筛选" data-running-sports hidden></div>
+		<section class="running-metrics" aria-label="运动指标" aria-live="polite">
 			<div>
-				<span>总里程</span>
-				<strong data-running-total>-- km</strong>
+				<span data-running-label="total">总次数</span>
+				<strong data-running-total>--</strong>
 			</div>
 			<div>
-				<span>今年里程</span>
-				<strong data-running-year>-- km</strong>
+				<span data-running-label="year">今年次数</span>
+				<strong data-running-year>--</strong>
 			</div>
 			<div>
-				<span>本月里程</span>
-				<strong data-running-month>-- km</strong>
+				<span data-running-label="month">本月次数</span>
+				<strong data-running-month>--</strong>
 			</div>
 			<div>
-				<span>平均配速</span>
+				<span data-running-label="pace">运动时长</span>
 				<strong data-running-pace>--</strong>
 			</div>
 		</section>
@@ -32,31 +34,34 @@
 		<section class="running-detail-grid">
 			<div class="running-calendar-panel">
 				<header class="running-block-head">
-					<h2>Training Calendar</h2>
+					<h2>运动日历</h2>
 				</header>
-				<div class="running-calendars" data-running-calendar aria-label="按年份展示跑步日历"></div>
+				<div class="running-calendars" data-running-calendar aria-label="按年份展示运动日历"></div>
 			</div>
 		</section>
 
 		<section class="running-table-wrap">
 			<div class="running-visual-head">
-				<h2>Recent Runs</h2>
-				<strong data-running-recent-count>--</strong>
+				<h2>最近活动</h2>
+				<strong data-running-recent-count aria-live="polite">--</strong>
 			</div>
-			<table class="running-table">
-				<thead>
-					<tr>
-						<th>日期</th>
-						<th>名称</th>
-						<th>距离</th>
-						<th>时长</th>
-						<th>配速</th>
-					</tr>
-				</thead>
-				<tbody data-running-table>
-					<tr><td colspan="5">加载中...</td></tr>
-				</tbody>
-			</table>
+			<div class="running-table-scroll" role="region" aria-label="活动明细" tabindex="0">
+				<table class="running-table">
+					<thead>
+						<tr>
+							<th scope="col">日期</th>
+							<th scope="col">名称</th>
+							<th scope="col">类型</th>
+							<th scope="col">距离</th>
+							<th scope="col">时长</th>
+							<th scope="col">配速 / 速度</th>
+						</tr>
+					</thead>
+					<tbody data-running-table>
+						<tr><td colspan="6">加载中...</td></tr>
+					</tbody>
+				</table>
+			</div>
 			<button class="running-load-more" type="button" data-running-load-more hidden>加载更多</button>
 		</section>
 	</div>
