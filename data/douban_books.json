@@ -1,5 +1,115 @@
 [
   {
+    "title": "菌络万象",
+    "url": "https://book.douban.com/subject/37088268/",
+    "cover": "/images/douban/37088268.webp",
+    "author": "［英］默林・谢尔德雷克（Merlin Sheldrake）",
+    "meta": "罗丁豪 / 北京联合出版公司 / 2024-11 / 88.00元",
+    "rating": 5,
+    "readDate": "2026-11-28",
+    "comment": "读过几本关于树木森林的自然科学书籍，都提到了真菌对树木的影响，一直想要深入，无意中看到这本书真是令人惊喜。没想到真菌如此迷人，亿万年来默默影响着世界。",
+    "remoteCover": "https://img9.doubanio.com/view/subject/l/public/s34989005.webp"
+  },
+  {
+    "title": "八王之乱",
+    "url": "https://book.douban.com/subject/38188677/",
+    "cover": "/images/douban/38188677.webp",
+    "author": "张璟琳",
+    "meta": "北京联合出版公司 / 2026-4 / 128.00元",
+    "rating": 4,
+    "readDate": "2026-11-28",
+    "comment": "之前对于西晋的了解仅限于司马家，读完才知如此“精彩”。在那样一个残酷的时代，即便是生在帝王家也难以善终啊，真是残酷。",
+    "remoteCover": "https://img9.doubanio.com/view/subject/l/public/s35527395.webp"
+  },
+  {
+    "title": "树的呼吸",
+    "url": "https://book.douban.com/subject/36526452/",
+    "cover": "/images/douban/36526452.webp",
+    "author": "[德]彼得·渥雷本",
+    "meta": "张倩 / 中信出版集团 / 2023-11-20 / 49.80",
+    "rating": 4,
+    "readDate": "2026-11-28",
+    "comment": "",
+    "remoteCover": "https://img9.doubanio.com/view/subject/l/public/s34704266.webp"
+  },
+  {
+    "title": "树的秘密语言",
+    "url": "https://book.douban.com/subject/34672132/",
+    "cover": "/images/douban/34672132.webp",
+    "author": "[德]彼得·渥雷本",
+    "meta": "陈怡欣 / 北京联合出版公司 / 2019-8 / 59.9元",
+    "rating": 4,
+    "readDate": "2026-11-28",
+    "comment": "非常喜欢这本，但是我有一点疑问，作者对于树是不是过于拟人化了？",
+    "remoteCover": "https://img9.doubanio.com/view/subject/l/public/s33461655.webp"
+  },
+  {
+    "title": "读库 2604",
+    "url": "https://book.douban.com/subject/38614847/",
+    "cover": "/images/douban/38614847.webp",
+    "author": "新星出版社",
+    "meta": "2026-8 / 66元",
+    "rating": 4,
+    "readDate": "2026-11-28",
+    "comment": "这一期质量还挺好的，都是我的兴趣点。",
+    "remoteCover": "https://img3.doubanio.com/view/subject/l/public/s35654349.webp"
+  },
+  {
+    "title": "另一个国度",
+    "url": "https://book.douban.com/subject/38447083/",
+    "cover": "/images/douban/38447083.webp",
+    "author": "杨潇",
+    "meta": "民主与建设出版社 / 2026-6 / 88.00元",
+    "rating": 4,
+    "readDate": "2026-11-28",
+    "comment": "好看是好看，知识性密度太高了，过完瘾就过完了瘾",
+    "remoteCover": "https://img3.doubanio.com/view/subject/l/public/s35497878.webp"
+  },
+  {
+    "title": "发现东亚",
+    "url": "https://book.douban.com/subject/36827633/",
+    "cover": "/images/douban/36827633.webp",
+    "author": "宋念申",
+    "meta": "新星出版社 / 2024-5 / 69.00元",
+    "rating": 4,
+    "readDate": "2026-11-28",
+    "comment": "东亚这个概念原来不仅仅是地理上的东亚三国，也可以是一个政治上的概念。在近一两百年从一个东亚朝贡体系走向现代化。然后日本又走向了殖民扩张，军国主义兴起，给周边国家，带来了巨大灾难。",
+    "remoteCover": "https://img2.doubanio.com/view/subject/l/public/s34858111.webp"
+  },
+  {
+    "title": "心·眼",
+    "url": "https://book.douban.com/subject/37367278/",
+    "cover": "/images/douban/37367278.webp",
+    "author": "程蕾蕾",
+    "meta": "上海译文出版社 / 2025-6-1 / 58",
+    "rating": 3,
+    "readDate": "2026-10-05",
+    "comment": "故事性挺强，但同时这又是缺点，显得科普突兀了",
+    "remoteCover": "https://img3.doubanio.com/view/subject/l/public/s35163008.webp"
+  },
+  {
+    "title": "东方快车谋杀案",
+    "url": "https://book.douban.com/subject/30466191/",
+    "cover": "/images/douban/30466191.webp",
+    "author": "[英] 阿加莎·克里斯蒂",
+    "meta": "郑桥 / 新星出版社 / 2019-5 / 49.00元",
+    "rating": 5,
+    "readDate": "2026-10-04",
+    "comment": "不愧是阿婆，太精彩了。堵车路上一点都不漫长了。",
+    "remoteCover": "https://img3.doubanio.com/view/subject/l/public/s32328562.webp"
+  },
+  {
+    "title": "尼罗河上的惨案",
+    "url": "https://book.douban.com/subject/30133213/",
+    "cover": "/images/douban/30133213.webp",
+    "author": "[英] 阿加莎·克里斯蒂",
+    "meta": "张乐敏 / 新星出版社 / 2018-3 / 49.00元",
+    "rating": 4,
+    "readDate": "2026-10-04",
+    "comment": "第一次读阿婆，一开始那么长的铺垫差点弃了",
+    "remoteCover": "https://img3.doubanio.com/view/subject/l/public/s29682713.webp"
+  },
+  {
     "title": "迷人的温度",
     "url": "https://book.douban.com/subject/27016304/",
     "cover": "/images/douban/27016304.jpg",
