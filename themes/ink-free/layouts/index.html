@@ -9,7 +9,7 @@
 		{{ $weekly := where .Site.RegularPages "Section" "weekly" }}
 		{{ $posts := where .Site.RegularPages "Section" "posts" }}
 		{{ $readingPages := where .Site.RegularPages "Section" "reading" }}
-		{{ $books := .Site.Data.douban_books | default (slice) }}
+		{{ $books := hugo.Data.douban_books | default (slice) }}
 		{{ $visiblePosts := where $posts "Params.hidden" "ne" true }}
 		{{ $visibleWeekly := where $weekly "Params.hidden" "ne" true }}
 		{{ $visibleReading := where $readingPages "Params.hidden" "ne" true }}
